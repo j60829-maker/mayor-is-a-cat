@@ -1,0 +1,36 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>《市長是一隻貓》完整遊戲規則</title><style>body{max-width:920px;margin:24px auto;padding:0 18px;font:16px/1.7 system-ui,sans-serif}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}section{margin:2rem 0}a{color:#225ab0}</style></head>
+<body>
+<h1>《市長是一隻貓》完整遊戲規則</h1>
+<p>此 GitHub Pages 頁面由儲存庫原始規則自動組合，包含啟動索引與五份規則模組的全文。若已實際取得本頁六份完整正文、原第1–11節及各檔尾標記，視為已取得啟動索引第0節要求的六份文件，不需重複連線。若正文缺失，不得依據標記或摘要開局；應補讀相應原始文件。完整後依第七節開始遊戲。所有遊戲機制仍以原文為準。</p>
+<section><h2>GAME_RULES.md</h2>
+{% capture document %}{% include_relative GAME_RULES.md %}{% endcapture %}
+<pre>{{ document | escape }}</pre>
+</section>
+<section><h2>WORLD.md</h2>
+{% capture document %}{% include_relative WORLD.md %}{% endcapture %}
+<pre>{{ document | escape }}</pre>
+</section>
+<section><h2>CHARACTERS.md</h2>
+{% capture document %}{% include_relative CHARACTERS.md %}{% endcapture %}
+<pre>{{ document | escape }}</pre>
+</section>
+<section><h2>MAYORS.md</h2>
+{% capture document %}{% include_relative MAYORS.md %}{% endcapture %}
+<pre>{{ document | escape }}</pre>
+</section>
+<section><h2>GAMEPLAY.md</h2>
+{% capture document %}{% include_relative GAMEPLAY.md %}{% endcapture %}
+<pre>{{ document | escape }}</pre>
+</section>
+<section><h2>ELECTION.md</h2>
+{% capture document %}{% include_relative ELECTION.md %}{% endcapture %}
+<pre>{{ document | escape }}</pre>
+</section>
+<p>完整頁面結束：PAGES_RULES_END</p>
+</body>
+</html>
